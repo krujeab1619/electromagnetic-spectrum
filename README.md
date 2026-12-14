@@ -1,2 +1,15 @@
-# electromagnetic-spectrum
-ใบความรู้ที่ 18.2 สเปกตรัมคลื่นแม่เหล็กไฟฟ้า
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electromagnetic-spectrum</title>
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: none; display: block; }
+  </style>
+</head>
+<body>
+  <iframe src="https://script.google.com/macros/s/AKfycbw46-RduS4XgbH0mA__S-COalP91M2mTFqXYd3yKSIo38ZKiTfEzd2zy0THjmmrixzSGg/exec?sub=%E0%B8%A733206&mat=MAT_004&mode=single"></iframe>
+</body>
+</html>
